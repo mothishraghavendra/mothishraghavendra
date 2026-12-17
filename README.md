@@ -40,7 +40,7 @@ Currently, I’m focused on strengthening my skills in full-stack development, A
 ### Technical Skills
 
 #### Languages & Frameworks
-[![My Skills](https://skillicons.dev/icons?i=py,js,java,cpp,cs,html,css,php,nodejs,express,react,django,flask,dotnet)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=py,js,java,cpp,cs,html,css,php,nodejs,express,react,django,fastapi,dotnet)](https://skillicons.dev)
 
 #### Databases & Tools
 [![Databases and Tools](https://skillicons.dev/icons?i=mongodb,mysql,git,github,linux,kali,anaconda,notion)](https://skillicons.dev)
